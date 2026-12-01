@@ -1,7 +1,21 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-11-30T13:51:45.929Z",
+  "updatedAt": "2026-12-01T05:51:40.882Z",
   "articles": [
+    {
+      "title": "Our solar system may have gotten a big jump-start from magnetism",
+      "link": "https://www.snexplores.org/article/magnetic-field-start-solar-system",
+      "published": "2026-11-30T11:30:00.000Z",
+      "snippet": "Roughly 4.5-billion-year-old meteorites reveal that a powerful magnetic field may have helped fuel our sun’s early growth and kick off the solar system.",
+      "summary": "Ancient meteorites show that a powerful magnetic field may have helped fuel the sun's early growth. This magnetic field also likely helped kick off the creation of our solar system 4.5 billion years ago."
+    },
+    {
+      "title": "Scientists Say: Allotrope",
+      "link": "https://www.snexplores.org/article/scientists-say-allotrope-definition-pronunciation",
+      "published": "2026-11-30T11:30:00.000Z",
+      "snippet": "Diamonds are hard and glittery. Graphite is flaky and dark. Yet, both consist of pure carbon. The difference lies in how atoms are arranged.",
+      "summary": "Diamonds and graphite are both made of pure carbon, but diamonds are hard and glittery while graphite is flaky and dark. This difference happens because their atoms are arranged in different ways."
+    },
     {
       "title": "Our solar system may have gotten a big jump-start from magnetism",
       "link": "https://www.snexplores.org/article/magnetic-field-start-solar-system",
@@ -15,6 +29,13 @@
       "published": "2026-11-30T11:30:00.000Z",
       "snippet": "Diamonds are hard and glittery. Graphite is flaky and dark. Yet, both consist of pure carbon. The difference lies in how atoms are arranged.",
       "summary": "Diamonds and graphite are both made of pure carbon, but diamonds are hard and glittery while graphite is flaky and dark. This difference happens because their atoms are arranged in different ways."
+    },
+    {
+      "title": "Insects once had 24 legs",
+      "link": "https://www.snexplores.org/article/insects-had-24-legs",
+      "published": "2026-11-25T11:30:00.000Z",
+      "snippet": "A many-legged creature from long ago helps fill a major gap in the fossil record — and hints at how today’s insects ended up with just six legs.",
+      "summary": "An ancient many-legged creature helps fill a major gap in the fossil record. This ancient animal also hints at how today insects ended up with just six legs."
     },
     {
       "title": "Insects once had 24 legs",
@@ -64,27 +85,6 @@
       "published": "2026-11-25T11:30:00.000Z",
       "snippet": "A many-legged creature from long ago helps fill a major gap in the fossil record — and hints at how today’s insects ended up with just six legs.",
       "summary": "An ancient many-legged creature helps fill a major gap in the fossil record. This ancient animal also hints at how today insects ended up with just six legs."
-    },
-    {
-      "title": "Insects once had 24 legs",
-      "link": "https://www.snexplores.org/article/insects-had-24-legs",
-      "published": "2026-11-25T11:30:00.000Z",
-      "snippet": "A many-legged creature from long ago helps fill a major gap in the fossil record — and hints at how today’s insects ended up with just six legs.",
-      "summary": "An ancient many-legged creature helps fill a major gap in the fossil record. This old creature also hints at how today's insects ended up with just six legs."
-    },
-    {
-      "title": "Insects once had 24 legs",
-      "link": "https://www.snexplores.org/article/insects-had-24-legs",
-      "published": "2026-11-25T11:30:00.000Z",
-      "snippet": "A many-legged creature from long ago helps fill a major gap in the fossil record — and hints at how today’s insects ended up with just six legs.",
-      "summary": "An ancient many-legged creature helps fill a major gap in the fossil record. This ancient animal also hints at how today's insects ended up with just six legs."
-    },
-    {
-      "title": "Insects once had 24 legs",
-      "link": "https://www.snexplores.org/article/insects-had-24-legs",
-      "published": "2026-11-25T11:30:00.000Z",
-      "snippet": "A many-legged creature from long ago helps fill a major gap in the fossil record — and hints at how today’s insects ended up with just six legs.",
-      "summary": "An ancient many-legged creature helps fill a major gap in the fossil record. This discovery hints at how today insects ended up with just six legs."
     }
   ]
 }
