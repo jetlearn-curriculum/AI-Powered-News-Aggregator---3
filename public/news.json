@@ -1,6 +1,6 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-04T22:34:21.626Z",
+  "updatedAt": "2026-12-05T07:57:20.417Z",
   "articles": [
     {
       "title": "Scorpion hairs inspired a device that detects breathing problems",
@@ -17,6 +17,20 @@
       "summary": null
     },
     {
+      "title": "Scorpion hairs inspired a device that detects breathing problems",
+      "link": "https://www.snexplores.org/article/scorpion-hair-detect-breathing-problems",
+      "published": "2026-12-04T11:30:00.000Z",
+      "snippet": "By copying the ultrasensitive hairs that help scorpions hunt in darkness, this sensor can pick up signs of lung disease from a single breath.",
+      "summary": null
+    },
+    {
+      "title": "KABOOM! How to study the science of explosions",
+      "link": "https://www.snexplores.org/article/explosion-science",
+      "published": "2026-12-03T11:30:00.000Z",
+      "snippet": "Better understanding explosions' powerful bursts of energy could help protect people — and answer deep questions about the universe.",
+      "summary": null
+    },
+    {
       "title": "KABOOM! How to study the science of explosions",
       "link": "https://www.snexplores.org/article/explosion-science",
       "published": "2026-12-03T11:30:00.000Z",
@@ -35,6 +49,13 @@
       "link": "https://www.snexplores.org/article/explosion-science",
       "published": "2026-12-03T11:30:00.000Z",
       "snippet": "Better understanding explosions' powerful bursts of energy could help protect people — and answer deep questions about the universe.",
+      "summary": null
+    },
+    {
+      "title": "Short-term help from AI can come with longer-term costs",
+      "link": "https://www.snexplores.org/article/ai-help-long-term-costs",
+      "published": "2026-12-02T11:30:00.000Z",
+      "snippet": "Using AI for easy shortcuts makes it harder to later complete tasks without help — and more likely we’ll just give up.",
       "summary": null
     },
     {
@@ -64,27 +85,6 @@
       "published": "2026-12-02T11:30:00.000Z",
       "snippet": "Using AI for easy shortcuts makes it harder to later complete tasks without help — and more likely we’ll just give up.",
       "summary": "Using AI shortcuts makes it harder to complete tasks later without help. It also makes people more likely to just give up."
-    },
-    {
-      "title": "Dazzling award-winning photos reveal tiny hidden worlds",
-      "link": "https://www.snexplores.org/article/dazzling-science-photos-nikon-2026",
-      "published": "2026-12-01T11:30:00.000Z",
-      "snippet": "Winners of this year’s Nikon Small World contest captured flying ink droplets, a molting tardigrade, an adorable jumping spider and more.",
-      "summary": null
-    },
-    {
-      "title": "Dazzling award-winning photos reveal tiny hidden worlds",
-      "link": "https://www.snexplores.org/article/dazzling-science-photos-nikon-2026",
-      "published": "2026-12-01T11:30:00.000Z",
-      "snippet": "Winners of this year’s Nikon Small World contest captured flying ink droplets, a molting tardigrade, an adorable jumping spider and more.",
-      "summary": null
-    },
-    {
-      "title": "Dazzling award-winning photos reveal tiny hidden worlds",
-      "link": "https://www.snexplores.org/article/dazzling-science-photos-nikon-2026",
-      "published": "2026-12-01T11:30:00.000Z",
-      "snippet": "Winners of this year’s Nikon Small World contest captured flying ink droplets, a molting tardigrade, an adorable jumping spider and more.",
-      "summary": null
     }
   ]
 }
