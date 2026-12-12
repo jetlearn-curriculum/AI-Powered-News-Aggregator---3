@@ -1,7 +1,14 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-11T23:40:15.318Z",
+  "updatedAt": "2026-12-12T14:53:37.388Z",
   "articles": [
+    {
+      "title": "A choir of ancient insects filled Jurassic rainforests with song",
+      "link": "https://www.snexplores.org/article/ancient-jurassic-sound-insect-songs",
+      "published": "2026-12-11T11:30:00.000Z",
+      "snippet": "Sound-making structures on preserved wings reveal the ancient insects’ mating calls. This allowed scientists to re-create part of a Jurassic soundscape.",
+      "summary": null
+    },
     {
       "title": "A choir of ancient insects filled Jurassic rainforests with song",
       "link": "https://www.snexplores.org/article/ancient-jurassic-sound-insect-songs",
@@ -38,10 +45,17 @@
       "summary": null
     },
     {
-      "title": "Watch these tiny snakes cartwheel to escape danger",
-      "link": "https://www.snexplores.org/article/video-tiny-snakes-cartwheel",
-      "published": "2026-12-09T11:30:00.000Z",
-      "snippet": "New videos offer a closer look at a rare escape behavior in some small Southeast Asian snakes.",
+      "title": "How one writer explored what brain rot does to us",
+      "link": "https://www.snexplores.org/article/writer-explored-what-brain-rot-does",
+      "published": "2026-12-10T11:30:00.000Z",
+      "snippet": "Kathryn Hulick’s award-winning writing on tech and AI aims to help people build a healthy relationship with their devices.",
+      "summary": null
+    },
+    {
+      "title": "Is the Southwest’s megadrought here to stay?",
+      "link": "https://www.snexplores.org/article/us-southwest-megadrought-climate",
+      "published": "2026-12-10T11:30:00.000Z",
+      "snippet": "After experiencing a historic drought lasting more than a quarter century, this vast region might face a long stretch of even drier years ahead.",
       "summary": null
     },
     {
@@ -66,24 +80,10 @@
       "summary": null
     },
     {
-      "title": "Meet the ‘fire amoeba,’ which thrives in record-breaking heat",
-      "link": "https://www.snexplores.org/article/fire-amoeba-heat-record",
-      "published": "2026-12-08T11:30:00.000Z",
-      "snippet": "Able to reproduce at 145 °F, the amoeba breaks the heat-tolerance record for eukaryotes — a domain of life that also includes plants, animals and fungi.",
-      "summary": null
-    },
-    {
-      "title": "Let’s learn about fireworks chemistry",
-      "link": "https://www.snexplores.org/article/lets-learn-about-fireworks-chemistry",
-      "published": "2026-12-08T11:30:00.000Z",
-      "snippet": "Why are some fireworks big booms of red sparks, while others are whistling ribbons of blue? Chemistry.",
-      "summary": null
-    },
-    {
-      "title": "Meet the ‘fire amoeba,’ which thrives in record-breaking heat",
-      "link": "https://www.snexplores.org/article/fire-amoeba-heat-record",
-      "published": "2026-12-08T11:30:00.000Z",
-      "snippet": "Able to reproduce at 145 °F, the amoeba breaks the heat-tolerance record for eukaryotes — a domain of life that also includes plants, animals and fungi.",
+      "title": "Watch these tiny snakes cartwheel to escape danger",
+      "link": "https://www.snexplores.org/article/video-tiny-snakes-cartwheel",
+      "published": "2026-12-09T11:30:00.000Z",
+      "snippet": "New videos offer a closer look at a rare escape behavior in some small Southeast Asian snakes.",
       "summary": null
     }
   ]
