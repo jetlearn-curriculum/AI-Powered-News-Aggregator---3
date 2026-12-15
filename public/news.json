@@ -1,7 +1,35 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-14T14:21:16.529Z",
+  "updatedAt": "2026-12-15T12:03:40.974Z",
   "articles": [
+    {
+      "title": "A newfound compound may fight a deadly brain-eating amoeba",
+      "link": "https://www.snexplores.org/article/compound-fight-brain-eating-amoeba",
+      "published": "2026-12-15T11:30:00.000Z",
+      "snippet": "A molecule from deep-sea bacteria slowed the amoeba’s growth in lab tests, raising hope for a new treatment.",
+      "summary": null
+    },
+    {
+      "title": "This teen measured potentially harmful chemicals in menstrual pads",
+      "link": "https://www.snexplores.org/article/phthalates-chemicals-menstrual-pads",
+      "published": "2026-12-15T11:30:00.000Z",
+      "snippet": "Drugstore brand pads contain more hormone-disrupting phthalates than organic pads, her experiment showed.",
+      "summary": null
+    },
+    {
+      "title": "Scientists Say: Habitat",
+      "link": "https://www.snexplores.org/article/scientists-say-habitat-definition-pronunciation",
+      "published": "2026-12-14T11:30:00.000Z",
+      "snippet": "Think of an aquarium tank or a pet tarantula's terrarium as a humanmade habitat.",
+      "summary": null
+    },
+    {
+      "title": "A true blue rose finally exists",
+      "link": "https://www.snexplores.org/article/true-blue-rose-flower-genes",
+      "published": "2026-12-14T11:30:00.000Z",
+      "snippet": "Scientists engineered roses to make blue pigments. But it took colorless helper molecules to finally get blue blooms.",
+      "summary": null
+    },
     {
       "title": "Scientists Say: Habitat",
       "link": "https://www.snexplores.org/article/scientists-say-habitat-definition-pronunciation",
@@ -52,38 +80,10 @@
       "summary": null
     },
     {
-      "title": "How one writer explored what brain rot does to us",
-      "link": "https://www.snexplores.org/article/writer-explored-what-brain-rot-does",
-      "published": "2026-12-10T11:30:00.000Z",
-      "snippet": "Kathryn Hulick’s award-winning writing on tech and AI aims to help people build a healthy relationship with their devices.",
-      "summary": null
-    },
-    {
-      "title": "Is the Southwest’s megadrought here to stay?",
-      "link": "https://www.snexplores.org/article/us-southwest-megadrought-climate",
-      "published": "2026-12-10T11:30:00.000Z",
-      "snippet": "After experiencing a historic drought lasting more than a quarter century, this vast region might face a long stretch of even drier years ahead.",
-      "summary": null
-    },
-    {
-      "title": "How one writer explored what brain rot does to us",
-      "link": "https://www.snexplores.org/article/writer-explored-what-brain-rot-does",
-      "published": "2026-12-10T11:30:00.000Z",
-      "snippet": "Kathryn Hulick’s award-winning writing on tech and AI aims to help people build a healthy relationship with their devices.",
-      "summary": null
-    },
-    {
-      "title": "Is the Southwest’s megadrought here to stay?",
-      "link": "https://www.snexplores.org/article/us-southwest-megadrought-climate",
-      "published": "2026-12-10T11:30:00.000Z",
-      "snippet": "After experiencing a historic drought lasting more than a quarter century, this vast region might face a long stretch of even drier years ahead.",
-      "summary": null
-    },
-    {
-      "title": "How one writer explored what brain rot does to us",
-      "link": "https://www.snexplores.org/article/writer-explored-what-brain-rot-does",
-      "published": "2026-12-10T11:30:00.000Z",
-      "snippet": "Kathryn Hulick’s award-winning writing on tech and AI aims to help people build a healthy relationship with their devices.",
+      "title": "A choir of ancient insects filled Jurassic rainforests with song",
+      "link": "https://www.snexplores.org/article/ancient-jurassic-sound-insect-songs",
+      "published": "2026-12-11T11:30:00.000Z",
+      "snippet": "Sound-making structures on preserved wings reveal the ancient insects’ mating calls. This allowed scientists to re-create part of a Jurassic soundscape.",
       "summary": null
     }
   ]
