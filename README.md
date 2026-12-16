@@ -1,35 +1,51 @@
-# AI Architects · Project 3: Give the AI a job (checkpoint)
+# Science News (AI-Powered News Aggregator)
 
-Finished state of Project 3. AI summaries are on (`"aiSummaries": true`). Each new story gets a 2-sentence summary from Gemini (`gemini-3.5-flash-lite`).
+A clean, kid-friendly science news website that fetches articles from RSS/Atom feeds, generates bite-sized 2-sentence summaries for ages 10–14 using Gemini (`gemini-3.5-flash-lite`), and publishes updates automatically to GitHub Pages.
 
-**Needs a secret:** Settings > Secrets and variables > Actions > New repository secret. Name `GEMINI_API_KEY`, value = the key from Google AI Studio. Without it the run shows a red X and the site keeps the stories without summaries.
+## Features
 
-Known on purpose: duplicates still appear until Project 4.
+- **Automated News & AI Summaries**: `scripts/update-news.mjs` reads the feed in `config.json`, summarizes articles with the Gemini API when `aiSummaries` is `true`, and writes them to `public/news.json`.
+- **Kid-Friendly Reader UI** (`index.html`):
+  - **Search & Topic Filters**: Filter stories by keyword or category (*All Stories*, *Space & Planets*, *Life & Microbes*, *Physics & Experiments*).
+  - **Large Text Toggle**: Increases font sizes for easier reading.
+  - **Read Aloud**: Built-in browser text-to-speech (`Listen` / `Stop`) on each article card.
+- **AI Studio & Express Server** (`server.js`): Serves the site and `public/news.json` on port `3000` in AI Studio.
+- **Scheduled Publishing**: GitHub Actions (`.github/workflows/update-site.yml`) refreshes news every 3 hours and deploys to GitHub Pages.
 
-## How this repo works
+> **Note:** Duplicate-article memory is intentionally disabled in `scripts/update-news.mjs` (`alreadySaved` returns `false` until Project 4).
+
+## Project Structure
 
 | File | What it does |
 | --- | --- |
-| `index.html` | The website. AI Studio replaces this with its own design; this plain version is the backup. |
-| `public/news.json` | The news the website shows. The bot rewrites it; never edit it by hand once the bot is on. |
-| `config.json` | The settings learners change: topic, feed, AI on or off, the summary prompt. |
-| `scripts/update-news.mjs` | The news bot. Reads the feed, asks Gemini for summaries, saves `news.json`. |
-| `.github/workflows/update-site.yml` | The timer. GitHub Actions runs the bot, then publishes the site to GitHub Pages. |
+| `index.html` | The Science News frontend with search, topic filters, Large Text mode, and Read Aloud. |
+| `server.js` | Express server used in AI Studio to serve `index.html` and `public/news.json` on port `3000`. |
+| `public/news.json` | Saved articles and AI summaries displayed by the website. |
+| `config.json` | Settings for topic title, RSS `feedUrl`, `maxArticles`, `aiSummaries`, Gemini `model`, and `summaryPrompt`. |
+| `scripts/update-news.mjs` | News bot that fetches the feed, requests Gemini summaries, and updates `public/news.json`. |
+| `.github/workflows/update-site.yml` | GitHub Actions workflow that runs the bot and deploys the site to GitHub Pages. |
+| `.env.example` | Environment variable template showing `GEMINI_API_KEY=`. |
 
-## One-time setup for a new copy
+## Deploying to GitHub Pages
 
-1. Keep the repository **Public** (free Actions and Pages need it).
-2. Settings > Pages > Build and deployment > Source: **GitHub Actions**.
-3. Actions tab > "Update and publish site" > **Run workflow**. Wait for the green tick.
-4. The site address appears on the run page and in Settings > Pages.
+1. Push/sync your AI Studio project to a **Public** GitHub repository (required for free GitHub Actions and GitHub Pages).
+2. **Add your Gemini API key** (unless `"aiSummaries": false` in `config.json`):
+   - Generate a key in [Google AI Studio](https://aistudio.google.com/apikey).
+   - In GitHub, go to **Settings > Secrets and variables > Actions > New repository secret**.
+   - Set **Name** to `GEMINI_API_KEY` and paste your key as the **Secret**.
+3. **Enable GitHub Pages**:
+   - Go to **Settings > Pages**.
+   - Under **Build and deployment > Source**, select **GitHub Actions**.
+4. **Run the workflow**:
+   - Go to **Actions > Update and publish site > Run workflow** (or push to `main`).
+   - Once complete, your live URL appears on the workflow run page and in **Settings > Pages**.
 
-## Topic feeds (checked 5 Oct 2026)
+## Topic Feeds
 
-| Topic | feedUrl |
+| Topic | `feedUrl` |
 | --- | --- |
-| Science (written for ages 10-14) | https://www.snexplores.org/feed |
-| Space | https://www.nasa.gov/news-release/feed/ |
-| Tech and startups (teacher check for suitability) | https://techcrunch.com/feed/ |
+| Science (written for ages 10–14) | `https://www.snexplores.org/feed` |
+| Space | `https://www.nasa.gov/news-release/feed/` |
+| Tech and startups (teacher check for suitability) | `https://techcrunch.com/feed/` |
 
-Part of the JetLearn **AI Architects** course, Projects 1-4.
-
+Part of the JetLearn **AI Architects** course, Projects 1–4.
