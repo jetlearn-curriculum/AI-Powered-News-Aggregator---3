@@ -1,16 +1,25 @@
 # Science News (AI-Powered News Aggregator)
 
-A clean, kid-friendly science news website that fetches articles from RSS/Atom feeds, generates bite-sized 2-sentence summaries for ages 10–14 using Gemini (`gemini-3.5-flash-lite`), and publishes updates automatically to GitHub Pages.
+## Project Overview
+
+**Science News** is an automated, kid-friendly news aggregator designed for readers ages 10–14. It combines a static web reader, a Node.js feed-processing bot, Gemini AI summarization, and GitHub Actions automation to keep science stories fresh without manual editing.
+
+Built in **Google AI Studio** and published via **GitHub Pages**, the project runs end-to-end with zero database setup:
+
+1. **Configure (`config.json`)**: Choose the topic title, RSS/Atom feed URL, article limit (`maxArticles`), AI summary toggle (`aiSummaries`), Gemini model (`gemini-3.5-flash-lite`), and summarization prompt.
+2. **Automate (`.github/workflows/update-site.yml`)**: A GitHub Actions workflow runs every 3 hours (via cron `17 */3 * * *`), on pushes to `main`, or manually from the **Actions** tab.
+3. **Fetch & Summarize (`scripts/update-news.mjs`)**: The bot downloads new articles from the configured feed, asks the Gemini API for a plain-text 2-sentence summary of each story, and saves the results to `public/news.json`.
+4. **Publish & Read (`index.html` / `server.js`)**: GitHub Pages hosts the static frontend (`index.html` + `news.json`), while `server.js` serves the live preview inside AI Studio on port `3000`.
 
 ## Features
 
-- **Automated News & AI Summaries**: `scripts/update-news.mjs` reads the feed in `config.json`, summarizes articles with the Gemini API when `aiSummaries` is `true`, and writes them to `public/news.json`.
+- **Automated News & AI Summaries**: Fetches articles from `https://www.snexplores.org/feed` (or any configured RSS/Atom feed) and summarizes them with Gemini when `aiSummaries` is enabled.
 - **Kid-Friendly Reader UI** (`index.html`):
   - **Search & Topic Filters**: Filter stories by keyword or category (*All Stories*, *Space & Planets*, *Life & Microbes*, *Physics & Experiments*).
   - **Large Text Toggle**: Increases font sizes for easier reading.
   - **Read Aloud**: Built-in browser text-to-speech (`Listen` / `Stop`) on each article card.
-- **AI Studio & Express Server** (`server.js`): Serves the site and `public/news.json` on port `3000` in AI Studio.
-- **Scheduled Publishing**: GitHub Actions (`.github/workflows/update-site.yml`) refreshes news every 3 hours and deploys to GitHub Pages.
+- **AI Studio Preview Server** (`server.js`): Serves `index.html` and `public/news.json` on port `3000` inside AI Studio.
+- **Scheduled GitHub Pages Deployment**: Automatically commits updated news and redeploys the site every 3 hours.
 
 > **Note:** Duplicate-article memory is intentionally disabled in `scripts/update-news.mjs` (`alreadySaved` returns `false` until Project 4).
 
