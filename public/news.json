@@ -1,12 +1,12 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-18T09:44:44.522Z",
+  "updatedAt": "2026-12-18T17:44:44.398Z",
   "articles": [
     {
-      "title": "A planet beyond our solar system may glow like Earth’s northern lights",
-      "link": "https://www.snexplores.org/article/radio-waves-exoplanet-aurora-glow",
-      "published": "2026-12-17T14:58:43.000Z",
-      "snippet": "Radio waves from the distant gas giant may hint at its auroral glow — and the superstrong magnetic field behind it.",
+      "title": "Math’s biggest mystery appears solved — with some help from AI",
+      "link": "https://www.snexplores.org/article/ai-solved-riemann-proof-math-mystery",
+      "published": "2026-12-18T11:30:00.000Z",
+      "snippet": "The proof apparently settles math's 167-year-old Riemann hypothesis, which is related to prime numbers.",
       "summary": null
     },
     {
@@ -24,10 +24,17 @@
       "summary": null
     },
     {
-      "title": "Experiment: Which materials block a Wi-Fi signal?",
-      "link": "https://www.snexplores.org/article/materials-block-wi-fi-signal",
-      "published": "2026-12-17T11:30:00.000Z",
-      "snippet": "Spotty Wi-Fi can be a big pain. Try testing different materials to see if they block internet connectivity.",
+      "title": "A planet beyond our solar system may glow like Earth’s northern lights",
+      "link": "https://www.snexplores.org/article/radio-waves-exoplanet-aurora-glow",
+      "published": "2026-12-17T14:58:43.000Z",
+      "snippet": "Radio waves from the distant gas giant may hint at its auroral glow — and the superstrong magnetic field behind it.",
+      "summary": null
+    },
+    {
+      "title": "A planet beyond our solar system may glow like Earth’s northern lights",
+      "link": "https://www.snexplores.org/article/radio-waves-exoplanet-aurora-glow",
+      "published": "2026-12-17T14:58:43.000Z",
+      "snippet": "Radio waves from the distant gas giant may hint at its auroral glow — and the superstrong magnetic field behind it.",
       "summary": null
     },
     {
@@ -52,24 +59,17 @@
       "summary": null
     },
     {
-      "title": "This comedy professor teaches students to be funnier",
-      "link": "https://www.snexplores.org/article/comedy-professor-teach-funny-humor",
-      "published": "2026-12-16T11:30:00.000Z",
-      "snippet": "Anne Libera helps students learn to build focus, listening and response skills as a group through improv and comedy.",
+      "title": "Experiment: Which materials block a Wi-Fi signal?",
+      "link": "https://www.snexplores.org/article/materials-block-wi-fi-signal",
+      "published": "2026-12-17T11:30:00.000Z",
+      "snippet": "Spotty Wi-Fi can be a big pain. Try testing different materials to see if they block internet connectivity.",
       "summary": null
     },
     {
-      "title": "This comedy professor teaches students to be funnier",
-      "link": "https://www.snexplores.org/article/comedy-professor-teach-funny-humor",
-      "published": "2026-12-16T11:30:00.000Z",
-      "snippet": "Anne Libera helps students learn to build focus, listening and response skills as a group through improv and comedy.",
-      "summary": null
-    },
-    {
-      "title": "This comedy professor teaches students to be funnier",
-      "link": "https://www.snexplores.org/article/comedy-professor-teach-funny-humor",
-      "published": "2026-12-16T11:30:00.000Z",
-      "snippet": "Anne Libera helps students learn to build focus, listening and response skills as a group through improv and comedy.",
+      "title": "Experiment: Which materials block a Wi-Fi signal?",
+      "link": "https://www.snexplores.org/article/materials-block-wi-fi-signal",
+      "published": "2026-12-17T11:30:00.000Z",
+      "snippet": "Spotty Wi-Fi can be a big pain. Try testing different materials to see if they block internet connectivity.",
       "summary": null
     },
     {
